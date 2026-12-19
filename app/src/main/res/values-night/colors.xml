@@ -1,0 +1,14 @@
+<resources>
+    <color name="surface_bg">#0B1120</color>
+    <color name="surface_card">#111827</color>
+    <color name="surface_subtle">#1E1B4B</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="typing_correct">#34D399</color>
+    <color name="typing_wrong">#F87171</color>
+    <color name="typing_wrong_bg">#450A0A</color>
+    <color name="typing_cursor_bg">#312E81</color>
+</resources>

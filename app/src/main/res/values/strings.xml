@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sentence Sprint</string>
+    <string name="subtitle_ready">Type the sentence below as fast as you can</string>
+    <string name="mode_quick">Quick</string>
+    <string name="mode_standard">Standard</string>
+    <string name="mode_challenge">Challenge</string>
+    <string name="label_wpm">WPM</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_best">Best</string>
+    <string name="label_streak">Streak</string>
+    <string name="hint_type_here">Start typing here…</string>
+    <string name="btn_next_sentence">Next Sentence</string>
+    <string name="btn_reset">Restart</string>
+    <string name="status_new_best">New Personal Best!</string>
+    <string name="status_completed">Round Complete!</string>
+</resources>
